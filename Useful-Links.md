@@ -14,12 +14,6 @@ Below are the official resources and tools related to the **LEWAS (Learning Enha
 
 ---
 
-## 💾 GitHub Repositories
-- [**Frontend Repository**](https://github.com/lewaslab/lewas-frontend) — Source code for the LEWAS website and user interface.  
-- [**Backend Repository**](https://github.com/lewaslab/lewas-backend) — API, database, and data services powering LEWAS.
-
----
-
 ## 📫 Contact & Collaboration
 - **Email:** lewaslab@vt.edu  
 - **Lead Institution:** Virginia Tech – Civil & Environmental Engineering Department  
