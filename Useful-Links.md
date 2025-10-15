@@ -4,7 +4,7 @@ Below are the official resources and tools related to the **LEWAS (Learning Enha
 
 ---
 
-## 🌐 Official Website
+## Official Website
 - [**LEWAS Website**](https://lewas.vercel.app/) — Main public site for project information, data, and updates.
 
 ---
@@ -14,7 +14,7 @@ Below are the official resources and tools related to the **LEWAS (Learning Enha
 
 ---
 
-## 📫 Contact & Collaboration
+## Contact & Collaboration
 - **Email:** lewaslab@vt.edu  
 - **Lead Institution:** Virginia Tech – Civil & Environmental Engineering Department  
 - **Contributors:** LEWAS Research Group  
