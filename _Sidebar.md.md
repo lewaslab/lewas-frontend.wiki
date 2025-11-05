@@ -1,4 +1,9 @@
-## LEWAS Wiki
+# LEWAS Wiki
 - [[Home]]
-- [[Useful Links]]
+- [[Overview]]
+- [[Live Creek Data]]
+- [[Data Dictionary]]
 - [[Research Questions]]
+- [[Team]]
+- [[Contributing]]
+- [[Useful Links]]
